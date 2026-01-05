@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Evelyn Vogue | Diseño de Modas</title>
+    <meta name="description" content="Portafolio de diseño de modas elegante y creativo.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="logo">EV.</div>
+        <div class="menu-toggle" id="mobile-menu">
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </div>
+        <ul class="nav-list">
+            <li><a href="#hero">Inicio</a></li>
+            <li><a href="#about">Sobre Mí</a></li>
+            <li><a href="#collection">Colección</a></li>
+            <li><a href="#contact">Contacto</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="hero" class="hero">
+        <div class="hero-content">
+            <h1 class="fade-in">Elegancia <br> Atemporal</h1>
+            <p class="fade-in delay-200">Diseñando el futuro de la moda con pasión y detalle.</p>
+            <a href="#collection" class="btn fade-in delay-400">Ver Colección</a>
+        </div>
+        <div class="hero-image-container">
+           <!-- Image will be inserted via CSS or separate img tag if preferred, CSS bg is cleaner for hero -->
+        </div>
+        <div class="scroll-indicator">
+            <span>Explorar</span>
+            <div class="line"></div>
+        </div>
+    </header>
+
+    <!-- About Section -->
+    <section id="about" class="about section-padding">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-image reveal-left">
+                    <img src="https://images.unsplash.com/photo-1585487000160-6ebcfceb0d03?q=80&w=1934&auto=format&fit=crop" alt="Diseñadora trabajando">
+                </div>
+                <div class="about-text reveal-right">
+                    <h2>La Esencia del Diseño</h2>
+                    <p>Mi nombre es Evelyn, y creo piezas que trascienden las tendencias. Mi enfoque combina la artesanía tradicional con siluetas modernas para la mujer contemporánea.</p>
+                    <p>Cada costura cuenta una historia de dedicación, texturas y formas que buscan realzar la belleza natural.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Collection Section -->
+    <section id="collection" class="collection section-padding">
+        <div class="container">
+            <div class="section-header reveal-up">
+                <h2>Última Colección</h2>
+                <p>Otoño / Invierno 2026</p>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item reveal-up delay-100">
+                    <img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?q=80&w=1887&auto=format&fit=crop" alt="Modelo con vestido elegante">
+                    <div class="overlay">
+                        <h3>Noir Élegance</h3>
+                    </div>
+                </div>
+                <div class="gallery-item reveal-up delay-200">
+                    <img src="https://images.unsplash.com/photo-1595777457583-95e059d581b8?q=80&w=1983&auto=format&fit=crop" alt="Detalle de tela y diseño">
+                    <div class="overlay">
+                        <h3>Texturas Orgánicas</h3>
+                    </div>
+                </div>
+                <div class="gallery-item reveal-up delay-300">
+                    <img src="https://images.unsplash.com/photo-1509631179647-0177331693ae?q=80&w=1888&auto=format&fit=crop" alt="Sesión de fotos moda">
+                    <div class="overlay">
+                        <h3>Urbano Chic</h3>
+                    </div>
+                </div>
+                <div class="gallery-item reveal-up delay-400">
+                    <img src="https://images.unsplash.com/photo-1581044777550-4cfa60707c03?q=80&w=1886&auto=format&fit=crop" alt="Diseño alta costura">
+                    <div class="overlay">
+                        <h3>Alta Costura</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact section-padding">
+        <div class="container reveal-up">
+            <h2>Hablemos de Arte</h2>
+            <p>¿Interesada en una pieza personalizada o colaboración?</p>
+            <a href="mailto:contacto@evelyndesign.com" class="btn btn-outline">Contactar</a>
+            
+            <footer class="footer">
+                <div class="social-links">
+                    <a href="#">Instagram</a>
+                    <a href="#">Behance</a>
+                    <a href="#">Pinterest</a>
+                </div>
+                <p>&copy; 2026 Evelyn Vogue. Todos los derechos reservados.</p>
+            </footer>
+        </div>
+    </section>
+
+    <script src="main.js"></script>
+</body>
+</html>
